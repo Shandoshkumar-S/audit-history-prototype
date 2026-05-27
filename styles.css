@@ -117,40 +117,6 @@ button {
   height: 100%;
 }
 
-.sf-mark {
-  position: relative;
-  width: 27px;
-  height: 20px;
-}
-
-.sf-mark span {
-  position: absolute;
-  width: 12px;
-  height: 4px;
-  border-radius: 5px;
-  background: var(--tmrc-logo);
-}
-
-.sf-mark span:nth-child(1) {
-  top: 2px;
-  left: 12px;
-}
-
-.sf-mark span:nth-child(2) {
-  top: 8px;
-  left: 6px;
-}
-
-.sf-mark span:nth-child(3) {
-  top: 14px;
-  left: 0;
-}
-
-.sf-mark span:nth-child(4) {
-  top: 8px;
-  left: 19px;
-}
-
 .tmrc-mainnav,
 .tmrc-subnav,
 .tma-mainnav,
@@ -632,6 +598,12 @@ button {
   color: #fff;
   font-size: 10px;
   font-weight: 700;
+}
+
+.tmrc-team-logo {
+  width: 28px;
+  height: 28px;
+  margin-right: 0;
 }
 
 .tma-title {

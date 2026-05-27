@@ -152,7 +152,7 @@ function chrome(active) {
   return `
     <div class="chrome-tabs">
       <button class="chrome-tab ${active === "tmrc" ? "active" : ""}" data-action="go-tmrc-risk">
-        <span class="chrome-dot"></span><span>StandardFusion - ${state.tmrcObject === "control" ? "Controls" : "Risk Assessments"}</span>
+        <span class="chrome-dot audit"></span><span>Teammate - ${state.tmrcObject === "control" ? "Controls" : "Risk Assessments"}</span>
       </button>
       <button class="chrome-tab ${active === "tma" ? "active" : ""}" data-action="go-tma-risk">
         <span class="chrome-dot audit"></span><span>${auditProject}</span>
@@ -169,7 +169,7 @@ function tmrcShell() {
       ${chrome("tmrc")}
       <div class="tmrc-shell">
         <header class="tmrc-topbar">
-          <div class="tmrc-brand"><span class="sf-mark"><span></span><span></span><span></span><span></span></span></div>
+          <div class="tmrc-brand"><span class="team-logo tmrc-team-logo">TM</span></div>
           <nav class="tmrc-mainnav" aria-label="TMRC main navigation">
             <button class="active">${iconLabel("O", "Organization")}</button>
             <button>${iconLabel("R", "Risk")}</button>
